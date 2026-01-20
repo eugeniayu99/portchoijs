@@ -1,14 +1,4 @@
-import { Geist, Geist_Mono } from "next/font/google";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+import "@/assets/scss/style.scss"
 
 export const metadata = {
   title: "EUGE 포트폴리오",
@@ -20,9 +10,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="ko">
       <link rel="icon" type="image/svg+xml" href="favicon.ico"/>
-      <body className={`${geistSans.variable} ${geistMono.variable}`}>
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
